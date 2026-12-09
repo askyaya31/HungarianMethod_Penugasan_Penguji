@@ -20,7 +20,7 @@ try:
 except Exception as e:
     st.error(f"Gagal memuat data: {e}"); st.stop()
 
-c1, c2, c3, c4 = st.columns(3)
+c1, c2, c3= st.columns(3)
 c1.metric("Mahasiswa", len(R["D"]["mhs"]))
 c2.metric("Dosen", len(R["D"]["dosen"]))
 c3.metric("Total biaya (Hungarian)", f"{R['total']:.4f}")
