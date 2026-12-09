@@ -1,0 +1,441 @@
+﻿id_dosen,nama_dosen,tanggal,hari,slot_id,jam_mulai,jam_selesai,ketersediaan
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-14,Senin,S1,08:00,09:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-14,Senin,S2,09:00,10:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-14,Senin,S3,13:00,14:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-14,Senin,S4,14:00,15:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-15,Selasa,S1,08:00,09:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-15,Selasa,S2,09:00,10:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-15,Selasa,S3,13:00,14:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-15,Selasa,S4,14:00,15:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-16,Rabu,S1,08:00,09:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-16,Rabu,S2,09:00,10:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-16,Rabu,S3,13:00,14:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-16,Rabu,S4,14:00,15:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-17,Kamis,S1,08:00,09:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-17,Kamis,S2,09:00,10:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-17,Kamis,S3,13:00,14:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-17,Kamis,S4,14:00,15:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-18,Jumat,S1,08:00,09:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-18,Jumat,S2,09:00,10:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-18,Jumat,S3,13:00,14:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-18,Jumat,S4,14:00,15:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-21,Senin,S1,08:00,09:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-21,Senin,S2,09:00,10:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-21,Senin,S3,13:00,14:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-21,Senin,S4,14:00,15:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-22,Selasa,S1,08:00,09:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-22,Selasa,S2,09:00,10:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-22,Selasa,S3,13:00,14:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-22,Selasa,S4,14:00,15:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-23,Rabu,S1,08:00,09:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-23,Rabu,S2,09:00,10:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-23,Rabu,S3,13:00,14:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-23,Rabu,S4,14:00,15:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-24,Kamis,S1,08:00,09:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-24,Kamis,S2,09:00,10:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-24,Kamis,S3,13:00,14:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-24,Kamis,S4,14:00,15:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-25,Jumat,S1,08:00,09:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-25,Jumat,S2,09:00,10:00,0
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-25,Jumat,S3,13:00,14:00,1
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",2026-12-25,Jumat,S4,14:00,15:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-14,Senin,S1,08:00,09:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-14,Senin,S2,09:00,10:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-14,Senin,S3,13:00,14:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-14,Senin,S4,14:00,15:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-15,Selasa,S1,08:00,09:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-15,Selasa,S2,09:00,10:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-15,Selasa,S3,13:00,14:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-15,Selasa,S4,14:00,15:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-16,Rabu,S1,08:00,09:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-16,Rabu,S2,09:00,10:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-16,Rabu,S3,13:00,14:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-16,Rabu,S4,14:00,15:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-17,Kamis,S1,08:00,09:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-17,Kamis,S2,09:00,10:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-17,Kamis,S3,13:00,14:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-17,Kamis,S4,14:00,15:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-18,Jumat,S1,08:00,09:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-18,Jumat,S2,09:00,10:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-18,Jumat,S3,13:00,14:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-18,Jumat,S4,14:00,15:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-21,Senin,S1,08:00,09:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-21,Senin,S2,09:00,10:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-21,Senin,S3,13:00,14:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-21,Senin,S4,14:00,15:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-22,Selasa,S1,08:00,09:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-22,Selasa,S2,09:00,10:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-22,Selasa,S3,13:00,14:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-22,Selasa,S4,14:00,15:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-23,Rabu,S1,08:00,09:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-23,Rabu,S2,09:00,10:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-23,Rabu,S3,13:00,14:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-23,Rabu,S4,14:00,15:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-24,Kamis,S1,08:00,09:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-24,Kamis,S2,09:00,10:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-24,Kamis,S3,13:00,14:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-24,Kamis,S4,14:00,15:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-25,Jumat,S1,08:00,09:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-25,Jumat,S2,09:00,10:00,1
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-25,Jumat,S3,13:00,14:00,0
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",2026-12-25,Jumat,S4,14:00,15:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-14,Senin,S1,08:00,09:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-14,Senin,S2,09:00,10:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-14,Senin,S3,13:00,14:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-14,Senin,S4,14:00,15:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-15,Selasa,S1,08:00,09:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-15,Selasa,S2,09:00,10:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-15,Selasa,S3,13:00,14:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-15,Selasa,S4,14:00,15:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-16,Rabu,S1,08:00,09:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-16,Rabu,S2,09:00,10:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-16,Rabu,S3,13:00,14:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-16,Rabu,S4,14:00,15:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-17,Kamis,S1,08:00,09:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-17,Kamis,S2,09:00,10:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-17,Kamis,S3,13:00,14:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-17,Kamis,S4,14:00,15:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-18,Jumat,S1,08:00,09:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-18,Jumat,S2,09:00,10:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-18,Jumat,S3,13:00,14:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-18,Jumat,S4,14:00,15:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-21,Senin,S1,08:00,09:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-21,Senin,S2,09:00,10:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-21,Senin,S3,13:00,14:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-21,Senin,S4,14:00,15:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-22,Selasa,S1,08:00,09:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-22,Selasa,S2,09:00,10:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-22,Selasa,S3,13:00,14:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-22,Selasa,S4,14:00,15:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-23,Rabu,S1,08:00,09:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-23,Rabu,S2,09:00,10:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-23,Rabu,S3,13:00,14:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-23,Rabu,S4,14:00,15:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-24,Kamis,S1,08:00,09:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-24,Kamis,S2,09:00,10:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-24,Kamis,S3,13:00,14:00,0
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-24,Kamis,S4,14:00,15:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-25,Jumat,S1,08:00,09:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-25,Jumat,S2,09:00,10:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-25,Jumat,S3,13:00,14:00,1
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",2026-12-25,Jumat,S4,14:00,15:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-14,Senin,S1,08:00,09:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-14,Senin,S2,09:00,10:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-14,Senin,S3,13:00,14:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-14,Senin,S4,14:00,15:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-15,Selasa,S1,08:00,09:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-15,Selasa,S2,09:00,10:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-15,Selasa,S3,13:00,14:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-15,Selasa,S4,14:00,15:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-16,Rabu,S1,08:00,09:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-16,Rabu,S2,09:00,10:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-16,Rabu,S3,13:00,14:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-16,Rabu,S4,14:00,15:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-17,Kamis,S1,08:00,09:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-17,Kamis,S2,09:00,10:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-17,Kamis,S3,13:00,14:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-17,Kamis,S4,14:00,15:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-18,Jumat,S1,08:00,09:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-18,Jumat,S2,09:00,10:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-18,Jumat,S3,13:00,14:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-18,Jumat,S4,14:00,15:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-21,Senin,S1,08:00,09:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-21,Senin,S2,09:00,10:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-21,Senin,S3,13:00,14:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-21,Senin,S4,14:00,15:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-22,Selasa,S1,08:00,09:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-22,Selasa,S2,09:00,10:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-22,Selasa,S3,13:00,14:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-22,Selasa,S4,14:00,15:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-23,Rabu,S1,08:00,09:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-23,Rabu,S2,09:00,10:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-23,Rabu,S3,13:00,14:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-23,Rabu,S4,14:00,15:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-24,Kamis,S1,08:00,09:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-24,Kamis,S2,09:00,10:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-24,Kamis,S3,13:00,14:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-24,Kamis,S4,14:00,15:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-25,Jumat,S1,08:00,09:00,0
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-25,Jumat,S2,09:00,10:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-25,Jumat,S3,13:00,14:00,1
+0010027504,"Dr. Wiharto, S.T., M.Kom.",2026-12-25,Jumat,S4,14:00,15:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-14,Senin,S1,08:00,09:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-14,Senin,S2,09:00,10:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-14,Senin,S3,13:00,14:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-14,Senin,S4,14:00,15:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-15,Selasa,S1,08:00,09:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-15,Selasa,S2,09:00,10:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-15,Selasa,S3,13:00,14:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-15,Selasa,S4,14:00,15:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-16,Rabu,S1,08:00,09:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-16,Rabu,S2,09:00,10:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-16,Rabu,S3,13:00,14:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-16,Rabu,S4,14:00,15:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-17,Kamis,S1,08:00,09:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-17,Kamis,S2,09:00,10:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-17,Kamis,S3,13:00,14:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-17,Kamis,S4,14:00,15:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-18,Jumat,S1,08:00,09:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-18,Jumat,S2,09:00,10:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-18,Jumat,S3,13:00,14:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-18,Jumat,S4,14:00,15:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-21,Senin,S1,08:00,09:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-21,Senin,S2,09:00,10:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-21,Senin,S3,13:00,14:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-21,Senin,S4,14:00,15:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-22,Selasa,S1,08:00,09:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-22,Selasa,S2,09:00,10:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-22,Selasa,S3,13:00,14:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-22,Selasa,S4,14:00,15:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-23,Rabu,S1,08:00,09:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-23,Rabu,S2,09:00,10:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-23,Rabu,S3,13:00,14:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-23,Rabu,S4,14:00,15:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-24,Kamis,S1,08:00,09:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-24,Kamis,S2,09:00,10:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-24,Kamis,S3,13:00,14:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-24,Kamis,S4,14:00,15:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-25,Jumat,S1,08:00,09:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-25,Jumat,S2,09:00,10:00,0
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-25,Jumat,S3,13:00,14:00,1
+0010027901,"Ristu Saptono, S.Si., M.T.",2026-12-25,Jumat,S4,14:00,15:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-14,Senin,S1,08:00,09:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-14,Senin,S2,09:00,10:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-14,Senin,S3,13:00,14:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-14,Senin,S4,14:00,15:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-15,Selasa,S1,08:00,09:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-15,Selasa,S2,09:00,10:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-15,Selasa,S3,13:00,14:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-15,Selasa,S4,14:00,15:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-16,Rabu,S1,08:00,09:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-16,Rabu,S2,09:00,10:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-16,Rabu,S3,13:00,14:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-16,Rabu,S4,14:00,15:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-17,Kamis,S1,08:00,09:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-17,Kamis,S2,09:00,10:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-17,Kamis,S3,13:00,14:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-17,Kamis,S4,14:00,15:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-18,Jumat,S1,08:00,09:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-18,Jumat,S2,09:00,10:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-18,Jumat,S3,13:00,14:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-18,Jumat,S4,14:00,15:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-21,Senin,S1,08:00,09:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-21,Senin,S2,09:00,10:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-21,Senin,S3,13:00,14:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-21,Senin,S4,14:00,15:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-22,Selasa,S1,08:00,09:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-22,Selasa,S2,09:00,10:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-22,Selasa,S3,13:00,14:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-22,Selasa,S4,14:00,15:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-23,Rabu,S1,08:00,09:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-23,Rabu,S2,09:00,10:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-23,Rabu,S3,13:00,14:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-23,Rabu,S4,14:00,15:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-24,Kamis,S1,08:00,09:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-24,Kamis,S2,09:00,10:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-24,Kamis,S3,13:00,14:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-24,Kamis,S4,14:00,15:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-25,Jumat,S1,08:00,09:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-25,Jumat,S2,09:00,10:00,1
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-25,Jumat,S3,13:00,14:00,0
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",2026-12-25,Jumat,S4,14:00,15:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-14,Senin,S1,08:00,09:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-14,Senin,S2,09:00,10:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-14,Senin,S3,13:00,14:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-14,Senin,S4,14:00,15:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-15,Selasa,S1,08:00,09:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-15,Selasa,S2,09:00,10:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-15,Selasa,S3,13:00,14:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-15,Selasa,S4,14:00,15:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-16,Rabu,S1,08:00,09:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-16,Rabu,S2,09:00,10:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-16,Rabu,S3,13:00,14:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-16,Rabu,S4,14:00,15:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-17,Kamis,S1,08:00,09:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-17,Kamis,S2,09:00,10:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-17,Kamis,S3,13:00,14:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-17,Kamis,S4,14:00,15:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-18,Jumat,S1,08:00,09:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-18,Jumat,S2,09:00,10:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-18,Jumat,S3,13:00,14:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-18,Jumat,S4,14:00,15:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-21,Senin,S1,08:00,09:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-21,Senin,S2,09:00,10:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-21,Senin,S3,13:00,14:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-21,Senin,S4,14:00,15:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-22,Selasa,S1,08:00,09:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-22,Selasa,S2,09:00,10:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-22,Selasa,S3,13:00,14:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-22,Selasa,S4,14:00,15:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-23,Rabu,S1,08:00,09:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-23,Rabu,S2,09:00,10:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-23,Rabu,S3,13:00,14:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-23,Rabu,S4,14:00,15:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-24,Kamis,S1,08:00,09:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-24,Kamis,S2,09:00,10:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-24,Kamis,S3,13:00,14:00,0
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-24,Kamis,S4,14:00,15:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-25,Jumat,S1,08:00,09:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-25,Jumat,S2,09:00,10:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-25,Jumat,S3,13:00,14:00,1
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",2026-12-25,Jumat,S4,14:00,15:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-14,Senin,S1,08:00,09:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-14,Senin,S2,09:00,10:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-14,Senin,S3,13:00,14:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-14,Senin,S4,14:00,15:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-15,Selasa,S1,08:00,09:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-15,Selasa,S2,09:00,10:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-15,Selasa,S3,13:00,14:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-15,Selasa,S4,14:00,15:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-16,Rabu,S1,08:00,09:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-16,Rabu,S2,09:00,10:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-16,Rabu,S3,13:00,14:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-16,Rabu,S4,14:00,15:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-17,Kamis,S1,08:00,09:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-17,Kamis,S2,09:00,10:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-17,Kamis,S3,13:00,14:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-17,Kamis,S4,14:00,15:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-18,Jumat,S1,08:00,09:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-18,Jumat,S2,09:00,10:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-18,Jumat,S3,13:00,14:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-18,Jumat,S4,14:00,15:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-21,Senin,S1,08:00,09:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-21,Senin,S2,09:00,10:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-21,Senin,S3,13:00,14:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-21,Senin,S4,14:00,15:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-22,Selasa,S1,08:00,09:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-22,Selasa,S2,09:00,10:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-22,Selasa,S3,13:00,14:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-22,Selasa,S4,14:00,15:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-23,Rabu,S1,08:00,09:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-23,Rabu,S2,09:00,10:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-23,Rabu,S3,13:00,14:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-23,Rabu,S4,14:00,15:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-24,Kamis,S1,08:00,09:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-24,Kamis,S2,09:00,10:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-24,Kamis,S3,13:00,14:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-24,Kamis,S4,14:00,15:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-25,Jumat,S1,08:00,09:00,0
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-25,Jumat,S2,09:00,10:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-25,Jumat,S3,13:00,14:00,1
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",2026-12-25,Jumat,S4,14:00,15:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-14,Senin,S1,08:00,09:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-14,Senin,S2,09:00,10:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-14,Senin,S3,13:00,14:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-14,Senin,S4,14:00,15:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-15,Selasa,S1,08:00,09:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-15,Selasa,S2,09:00,10:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-15,Selasa,S3,13:00,14:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-15,Selasa,S4,14:00,15:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-16,Rabu,S1,08:00,09:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-16,Rabu,S2,09:00,10:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-16,Rabu,S3,13:00,14:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-16,Rabu,S4,14:00,15:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-17,Kamis,S1,08:00,09:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-17,Kamis,S2,09:00,10:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-17,Kamis,S3,13:00,14:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-17,Kamis,S4,14:00,15:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-18,Jumat,S1,08:00,09:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-18,Jumat,S2,09:00,10:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-18,Jumat,S3,13:00,14:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-18,Jumat,S4,14:00,15:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-21,Senin,S1,08:00,09:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-21,Senin,S2,09:00,10:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-21,Senin,S3,13:00,14:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-21,Senin,S4,14:00,15:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-22,Selasa,S1,08:00,09:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-22,Selasa,S2,09:00,10:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-22,Selasa,S3,13:00,14:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-22,Selasa,S4,14:00,15:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-23,Rabu,S1,08:00,09:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-23,Rabu,S2,09:00,10:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-23,Rabu,S3,13:00,14:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-23,Rabu,S4,14:00,15:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-24,Kamis,S1,08:00,09:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-24,Kamis,S2,09:00,10:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-24,Kamis,S3,13:00,14:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-24,Kamis,S4,14:00,15:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-25,Jumat,S1,08:00,09:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-25,Jumat,S2,09:00,10:00,0
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-25,Jumat,S3,13:00,14:00,1
+0029117605,"Esti Suryani, S.Si.,M.Kom.",2026-12-25,Jumat,S4,14:00,15:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-14,Senin,S1,08:00,09:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-14,Senin,S2,09:00,10:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-14,Senin,S3,13:00,14:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-14,Senin,S4,14:00,15:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-15,Selasa,S1,08:00,09:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-15,Selasa,S2,09:00,10:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-15,Selasa,S3,13:00,14:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-15,Selasa,S4,14:00,15:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-16,Rabu,S1,08:00,09:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-16,Rabu,S2,09:00,10:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-16,Rabu,S3,13:00,14:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-16,Rabu,S4,14:00,15:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-17,Kamis,S1,08:00,09:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-17,Kamis,S2,09:00,10:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-17,Kamis,S3,13:00,14:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-17,Kamis,S4,14:00,15:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-18,Jumat,S1,08:00,09:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-18,Jumat,S2,09:00,10:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-18,Jumat,S3,13:00,14:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-18,Jumat,S4,14:00,15:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-21,Senin,S1,08:00,09:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-21,Senin,S2,09:00,10:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-21,Senin,S3,13:00,14:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-21,Senin,S4,14:00,15:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-22,Selasa,S1,08:00,09:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-22,Selasa,S2,09:00,10:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-22,Selasa,S3,13:00,14:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-22,Selasa,S4,14:00,15:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-23,Rabu,S1,08:00,09:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-23,Rabu,S2,09:00,10:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-23,Rabu,S3,13:00,14:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-23,Rabu,S4,14:00,15:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-24,Kamis,S1,08:00,09:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-24,Kamis,S2,09:00,10:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-24,Kamis,S3,13:00,14:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-24,Kamis,S4,14:00,15:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-25,Jumat,S1,08:00,09:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-25,Jumat,S2,09:00,10:00,1
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-25,Jumat,S3,13:00,14:00,0
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",2026-12-25,Jumat,S4,14:00,15:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-14,Senin,S1,08:00,09:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-14,Senin,S2,09:00,10:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-14,Senin,S3,13:00,14:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-14,Senin,S4,14:00,15:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-15,Selasa,S1,08:00,09:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-15,Selasa,S2,09:00,10:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-15,Selasa,S3,13:00,14:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-15,Selasa,S4,14:00,15:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-16,Rabu,S1,08:00,09:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-16,Rabu,S2,09:00,10:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-16,Rabu,S3,13:00,14:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-16,Rabu,S4,14:00,15:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-17,Kamis,S1,08:00,09:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-17,Kamis,S2,09:00,10:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-17,Kamis,S3,13:00,14:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-17,Kamis,S4,14:00,15:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-18,Jumat,S1,08:00,09:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-18,Jumat,S2,09:00,10:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-18,Jumat,S3,13:00,14:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-18,Jumat,S4,14:00,15:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-21,Senin,S1,08:00,09:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-21,Senin,S2,09:00,10:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-21,Senin,S3,13:00,14:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-21,Senin,S4,14:00,15:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-22,Selasa,S1,08:00,09:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-22,Selasa,S2,09:00,10:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-22,Selasa,S3,13:00,14:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-22,Selasa,S4,14:00,15:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-23,Rabu,S1,08:00,09:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-23,Rabu,S2,09:00,10:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-23,Rabu,S3,13:00,14:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-23,Rabu,S4,14:00,15:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-24,Kamis,S1,08:00,09:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-24,Kamis,S2,09:00,10:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-24,Kamis,S3,13:00,14:00,0
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-24,Kamis,S4,14:00,15:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-25,Jumat,S1,08:00,09:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-25,Jumat,S2,09:00,10:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-25,Jumat,S3,13:00,14:00,1
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",2026-12-25,Jumat,S4,14:00,15:00,0

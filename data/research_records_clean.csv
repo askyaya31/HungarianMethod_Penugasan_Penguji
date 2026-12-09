@@ -1,0 +1,44 @@
+﻿id_dosen,nama_dosen,program_studi,judul_penelitian,jenis,tahun
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",S-1 Informatika,Pengukuran Detak Jantung Janin Dalam Kandungan Menggunakan Android Dengan Algoritma Algoritma Wavelet Dan Clustering,Penelitian,2021
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,Pengembangan Model Intelligent Systems Untuk Deteksi Dini Faktor Risiko Dan Kejadian Penyakit Jantung Koroner Dengan Mempertimbangkan Biaya,Penelitian,2021
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,Analisis Kinerja Kombinasi Metode Segmentasi Dan Feature Extraction Citra Sel Darah Putih Pada Sistem Computer-Aided Diagnostic (CAD) Leukemia Subtype Acute Myeloid Leukemia (AML),Penelitian,2021
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,Deteksi Penyakit Daun Tomat Berdasarkan Tekstur Daun Menggunakan Algoritma Support Vector Machine,Penelitian,2021
+0010027901,"Ristu Saptono, S.Si., M.T.",S-1 Informatika,Data Distribution-Driven Model for Helpful Reviews Identification,Penelitian,2021
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",S-1 Informatika,Pengaruh Double Learning Pada Klasifikasi Penyakit Liver,Penelitian,2021
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",S-1 Informatika,Pemodelan Kejadian Terkonfirmasi Covid-19 (Coronavirus Disease2019) Di Indonesia Dengan Bayesian Networks,Penelitian,2021
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",S-1 Informatika,Membangun Local Knowledge Graph Dari Data Terstruktur,Penelitian,2021
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",S-1 Informatika,"Sistem Pendukung Keputusan Grouping People Dengan Algoritma ASP (Kombinasi AHP, SAW Dan Simple Permutation)",Penelitian,2021
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",S-1 Informatika,Formal Definition of An Attributed Predicate-Rdf (Ap-Rdf) And Its Middle Layer Technologies,Penelitian,2021
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",S-1 Informatika,Kompresi Citra Digital Menggunakan End-To-End Deep Learning Framework Dan Color-EmbeddedGrayscale Image,Penelitian,2021
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",S-1 Informatika,Penerapan Teknologi Deep Learning Pada Kompresi Citra Digital Berbasis Auto-Encoder Companding,Penelitian,2021
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",S-1 Informatika,Pemanfaatan Teknologi Deep Learning Untuk Menyelesaikan Permasalahan Inverse Halftoning Dan Deteksi Covid-19 Berdasarkan Analisa Citra Digital,Penelitian,2021
+0002038307,"Heri Prasetyo, S.Kom, M.Sc.Eng., Ph.D.",S-1 Informatika,Seri Pengamanan Data Multimedia: Metode Secret Sharing Untuk Kriptografi Visual,Penelitian,2021
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",S-1 Informatika,Rancang Bangun Purwarupa Budidaya Akuaponik Terintegrasi Dengan Sistem Sensor Internet of Things,Penelitian,2021
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",S-1 Informatika,Penyisipan Pesan Steganografi Dalam Setiap Segmen Video Sebagai Copyright Protection Menggunakan Metode Centroid Block,Penelitian,2020
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,Expert System for Pregnancy Risk Diagnosis Using Decision Tree and Dempster-Shafer Method,Penelitian,2024
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,e-LSTM: EfficientNet and Long Short-Term Memory Model for Detection of Glaucoma Diseases,Penelitian,2024
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,The use of genetic algorithm and particle swarm optimization on tiered feature selection method in machine learning-based coronary heart disease diagnosis system,Penelitian,2024
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,Automatic Obstructive Sleep Apnea Identification Using First Order Statistics Features of Electrocardiogram and Machine Learning,Penelitian,2024
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,Early detection of diabetes potential using cataract image processing approach,Penelitian,2024
+0010027504,"Dr. Wiharto, S.T., M.Kom.",S-1 Informatika,"Significance of weather condition, human mobility, and vaccination on global COVID-19 transmission",Penelitian,2024
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",S-1 Informatika,Application of Random Forest Algorithm with Information Gain Feature Selection for Baby Birth Weight Classification,Penelitian,2024
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",S-1 Informatika,Residual Network with Squeeze-And-Excitation Block for White Blood Cell Classification in Acute Myeloid Leukemia,Penelitian,2024
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",S-1 Informatika,Facial Emotion Recognition in Indonesian Image Captioning using CNN and LSTM,Penelitian,2024
+0017027003,"Dr. Umi Salamah, S.Si., M.Kom.",S-1 Informatika,The use of genetic algorithm and particle swarm optimization on tiered feature selection method in machine learning-based coronary heart disease diagnosis system,Penelitian,2024
+0029117605,"Esti Suryani, S.Si.,M.Kom.",S-1 Informatika,The use of genetic algorithm and particle swarm optimization on tiered feature selection method in machine learning-based coronary heart disease diagnosis system,Penelitian,2024
+0029117605,"Esti Suryani, S.Si.,M.Kom.",S-1 Informatika,Application of Random Forest Algorithm with Information Gain Feature Selection for Baby Birth Weight Classification,Penelitian,2024
+0029117605,"Esti Suryani, S.Si.,M.Kom.",S-1 Informatika,Residual Network with Squeeze-And-Excitation Block for White Blood Cell Classification in Acute Myeloid Leukemia,Penelitian,2024
+0029117605,"Esti Suryani, S.Si.,M.Kom.",S-1 Informatika,e-LSTM: EfficientNet and Long Short-Term Memory Model for Detection of Glaucoma Diseases,Penelitian,2024
+0010027901,"Ristu Saptono, S.Si., M.T.",S-1 Informatika,On the estimation of periodic signals in the diffusion process using a high-frequency scheme,Penelitian,2024
+0030126608,"Dr. Wiranto, M.Kom., M.Cs.",S-1 Informatika,The effect of augmented reality­based breaststroke swimming learning model on deaf students,Penelitian,2024
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",S-1 Informatika,Facial Emotion Recognition in Indonesian Image Captioning using CNN and LSTM,Penelitian,2024
+0012048303,"Sari Widya Sihwi, S.Kom., M.T.I.",S-1 Informatika,"Optimizing Speech Feature Extraction: A Comparative Study of MFCC, MFDWC, and MFWPC for Integration with Xception Block-Based CNN in Speech Emotion",Penelitian,2024
+0030116204,"Prof. Drs. Bambang Harjito, M.App.Sc., Ph.D.",S-1 Informatika,Improving Dynamic Security of the Least Significant Bit Using Block-Based Chaotic Multi-level LSB (BCM-LSB),Penelitian,2024
+0001067005,"Dr.Wisnu Widiarto, S.Si., M.T.",S-1 Informatika,Residual Network with Squeeze-And-Excitation Block for White Blood Cell Classification in Acute Myeloid Leukemia,Penelitian,2024
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",S-1 Informatika,Automated SPARQL Template for Flexible Question Answering,Penelitian,2024
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",S-1 Informatika,Comparative Analysis of Classification Algorithms Using Feature Selection Techniques to Predict On-Time Student Graduation,Penelitian,2024
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",S-1 Informatika,Merchant Segmentation Using K-Modes Clustering as QRIS Marketing Recommendations,Penelitian,2024
+0008068801,"Ardhi Wijayanto, S.Kom., M.Cs.",S-1 Informatika,Fast Naïve Bayes classifiers for COVID-19 news in social networks,Penelitian,2024
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",S-1 Informatika,Merchant Segmentation Using K-Modes Clustering as QRIS Marketing Recommendations,Penelitian,2024
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",S-1 Informatika,Automated SPARQL Template for Flexible Question Answering,Penelitian,2024
+0026107801,"Dr. Techn. Dewi Wisnu Wardani, S.Kom., M.S.",S-1 Informatika,Fast Naïve Bayes classifiers for COVID-19 news in social networks,Penelitian,2024

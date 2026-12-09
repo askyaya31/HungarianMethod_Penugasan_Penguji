@@ -1,0 +1,20 @@
+﻿id_dosen,nim,judul_penelitian,peminatan
+0017027003,L0122123,Analisis Kontribusi Waktu Tidur terhadap Skor Kecanduan Media Sosial pada Pelajar Menggunakan Hierarchical Modeling dengan Random Forest Regression,Computational Science
+0010027504,L0122124,Deteksi Academic Burnout Pada Mahasiswa Menggunakan Metode Stacking Ensemble Random Forest dan SVM,Computational Science
+0010027504,L0122031,Identifikasi Pola Perilaku Buzzer pada Twitter Menggunakan Metode Clustering (DBSCAN) Berbasis Fitur Aktivitas Akun,Computational Science
+0010027504,M0521062,Implementasi Hybrid Gated Attention dan Squeeze-And-Excitation untuk Segmentasi Sel Darah Putih Menggunakan Arsitektur Unet-Resnet34,Computational Science
+0010027901,M0521082,Perbandingan Performa Algoritma CLustering untuk Mengidentifikasi Pola Mata Kuliah Signifikan dalam Kinerja Akademik Mahasiswa,Computational Science
+0012048303,M0519081,Implementasi Kriptografi ChaCha20 dan Steganografi Least Significant Bit (LSB) Dengan Pengacakan Pseudo Random Number Generator (PRNG) Berperforma Ringan untuk Pengamanan Pesan pada Citra Digital,Information and Data Security
+0002038307,M0519064,Analisa Performa Deteksi Serangan DDoS Menggunakan Algoritma Random Forest dengan Seleksi Fitur Information Gain,Information and Data Security
+0026107801,M0517046,Analisis Perbandingan dan Implementasi Digital Signature Menggunakan Algoritma NTRU dan Elgamal untuk Sertifikat Elektronik,Information and Data Security
+0026107801,M0519068,Rekomendasi Musik dengan Menerapkan Social Influence dan Similarity Measures dalam Model Property Graph,Information System
+0026107801,M0518044,"Integrasi Knowledge Graph dari Data Terstruktur, Photo, dan File dengan Metode Wu Palmer Similarity dan Direct Mapping",Information System
+0002038307,M0518033,Perbandingan Kinerja IndoBERT dan SVM Studi Kasus Klasifikasi Berita Palsu,Information System
+0002038307,L0122065,EVALUASI STREAMING MJPEG DAN SNAPSHOT BERBASIS HTTP PADA SISTEM DETEKSI OBJEK TERPUSAT DENGAN RASPBERRY PI SEBAGAI EDGE DEVICE,Network & Distributed System
+0002038307,L0122010,ANALISIS KOMPARATIF PERFORMA DAN SKOR RESILIENSI KUANTUM (QERS) PADA IMPLEMENTASI STANDAR ML-KEM DI PROTOKOL MQTT MENGGUNAKAN INSTRUKSI VEKTOR ESP32-S3,Network & Distributed System
+0002038307,M0520005,SISTEM AYUNAN BAYI CERDAS BERBASIS INTERNET OF THINGS MENGGUNAKAN ANDROID DAN ESP32,Network & Distributed System
+0008068801,L0122033,Integrasi Convolutional Block Attention Module (CBAM) pada Arsitektur EfficientNetV2-S untuk Klasifikasi Jerawat pada Citra Wajah,Artificial Intelligence
+0030116204,L0122001,HALF-MAFUNET: ARSITEKTUR RINGAN BERBASIS MULTI-SCALE ADAPTIVE FUSION UNTUK SEGMENTASI CITRA MEDIS,Artificial Intelligence
+0010027504,L0122008,Peningkatan Kinerja Machine Learning Menggunakan Graph-Based Descriptor pada Klasifikasi Citra Batik Nitik,Artificial Intelligence
+0010027504,L0122015,Implementasi Random Forest dengan Synthetic Minority Over-Sampling Technique dan Shapley Additive Explanations untuk Interpretasi Model Deteksi Penipuan Kartu Kredit,Artificial Intelligence
+0010027504,L0122007,PERAMALAN PENJUALAN PRODUK SHORT LIFE-CYCLE MENGGUNAKAN PENDEKATAN CLUSTER-BASED DEEP LEARNING BERBASIS HDBSCAN DAN BILSTM,Artificial Intelligence
